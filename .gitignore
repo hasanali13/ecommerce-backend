@@ -1,0 +1,57 @@
+## .NET / ASP.NET Core
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+
+## NuGet
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstats
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publishsettings
+launchSettings.json
+
+## Rider / JetBrains
+.idea/
+*.sln.iml
+
+## User-specific files
+appsettings.Development.json
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+**/Properties/serviceDependencies.json
+**/Properties/serviceDependencies.local.json
+
+## EF Migrations (keep migrations, ignore snapshots are tracked)
+
+## OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Misc
+*.log
+*.swp
+*.bak
+*.tmp
